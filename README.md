@@ -4,13 +4,15 @@ Prototip static, responsive, în limba română, realizat pe baza documentului d
 
 ## Rulare locală
 
-Deschide `index.html` în browser sau pornește un server static din acest director, de exemplu:
+Clonează repository-ul și pornește un server static:
 
 ```sh
+git clone https://github.com/odainiimariaw2313-source/Digix-MD.git
+cd Digix-MD
 python3 -m http.server 8000
 ```
 
-Apoi accesează `http://localhost:8000`.
+Apoi accesează `http://localhost:8000`. Dacă versiunea dorită este pe o ramură separată, folosește `git switch numele-ramurii` înainte de a porni serverul. Este necesar Python 3; nu sunt necesare PHP, instalarea pachetelor sau compilare. Poți deschide și `index.html` direct în browser.
 
 ## Ce include
 
