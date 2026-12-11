@@ -246,3 +246,61 @@ h1 { max-width: 610px; margin-bottom: 22px; font-size: clamp(42px, 5.2vw, 65px);
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js-ready .reveal { opacity: 1; transform: none; }
 }
+
+/* Readability and page-width refinements. */
+.container { width: min(1280px, calc(100% - 40px)); }
+body { font-size: 16px; }
+.nav-links { font-size: 14px; }
+.button, .button-small { font-size: 14px; }
+.eyebrow { font-size: 12px; }
+.hero-description { max-width: 600px; }
+.hero-footnote, .hero-bottom, .industry-tags { font-size: 13px; }
+.visual-brand { font-size: 13px; }
+.visual-brand small, .live-pill, .chat-date, .visual-caption, .floating-note small { font-size: 10px; }
+.visual-status, .chat-message, .chat-reply p, .visual-input { font-size: 12px; }
+.reply-name, .floating-note b { font-size: 11px; }
+.problem-card h3, .process-step h3 { font-size: 17px; }
+.problem-card p, .process-step p, .industry-card p { font-size: 14px; }
+.solution-line { font-size: 12px; }
+.solution-line b { font-size: 11px; }
+.section-note, .process-footnote, .industry-note { font-size: 12px; }
+.demo-disclaimer { font-size: 13px; }
+.text-link { font-size: 14px; }
+.agent-id b { font-size: 14px; }
+.agent-id small, .demo-window-footer { font-size: 12px; }
+.demo-message p { font-size: 13px; }
+.demo-message.system-message p, .calculator-card-heading small { font-size: 12px; }
+.quick-questions button, .calculator-card label, .calculator-card output,
+.calculator-result > span, .calculator-caveat, .industry-cta a { font-size: 12px; }
+.chat-compose input { font-size: 13px; }
+.process-step h3 { font-size: 16px; }
+.calculation-formula { font-size: 11px; }
+.calculator-card-heading b { font-size: 15px; }
+.industry-card h3 { font-size: 15px; }
+.industry-arrow { font-size: 16px; }
+.faq-list summary { font-size: 14px; }
+.faq-list details p { font-size: 13px; }
+.contact-promise, .contact-form label, .contact-form > p:not(.form-privacy):not(.form-feedback),
+.contact-form input, .contact-form select, .contact-form textarea { font-size: 12px; }
+.contact-form h3 { font-size: 17px; }
+.form-submit { font-size: 13px; }
+.form-privacy, .form-feedback { font-size: 11px; }
+.footer-main > p, .footer-links { font-size: 12px; }
+.footer-bottom { font-size: 11px; }
+.industry-demo { font-size: 11px; }
+.demo-summary p { font-size: 12px; }
+
+@media (max-width: 680px) {
+  .container { width: min(100% - 24px, 520px); }
+  .eyebrow { font-size: 11px; }
+  .hero-description { font-size: 16px; }
+  .hero-actions .button { font-size: 13px; }
+  .floating-note b { font-size: 10px; }
+  .floating-note small { font-size: 9px; }
+  .section-heading > p:last-child, .experience-copy > p:not(.eyebrow),
+  .calculator-copy > p:not(.eyebrow), .faq-intro > p:not(.eyebrow),
+  .contact-copy > p:not(.eyebrow) { font-size: 14px; }
+  .quick-questions button { font-size: 10px; }
+  .calculation-formula { font-size: 10px; }
+  .footer-bottom { font-size: 10px; }
+}
