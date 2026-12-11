@@ -14,11 +14,12 @@ Apoi accesează `http://localhost:8000`.
 
 ## Ce include
 
-- Landing page cu mesaj orientat spre rezultate și CTA-uri către solicitarea unei demonstrații.
-- Chatbot imobiliar demonstrativ cu răspunsuri predefinite; nu este conectat la un model AI sau la sistemul DIGIX.
-- Calculator estimativ al timpului lunar alocat conversațiilor, fără a promite economii.
-- Secțiuni pentru proces, industrii și întrebări frecvente.
-- Formular cu validare în browser și confirmare locală; datele nu sunt trimise și nu sunt stocate.
-- Layout responsive, navigare mobilă și suport pentru preferința de reducere a mișcării.
+- Landing page SaaS în tema navy, cu CTA-uri către demonstrație și formular.
+- Demo de chat cu răspunsuri simulate pentru imobiliare, clinici, saloane, comerț și servicii profesionale.
+- Calculator estimativ pentru timpul lunar petrecut în conversații; nu promite economii garantate.
+- Secțiuni de probleme și soluții, proces în trei pași, industrii și întrebări frecvente.
+- Formular cu validare și confirmare locală; include domeniu și mesaj opțional, fără transmitere sau stocare.
+- Animații fade-up, indicare de tastare, apariție numerică a calculatorului, navigare mobilă și `prefers-reduced-motion`.
+- Variante alternative ale paginii disponibile separat în `Varianta2/`.
 
 Funcționalitățile, integrările, prețurile și rezultatele DIGIX sunt marcate ca informații ce trebuie confirmate cu echipa înainte de publicare.
